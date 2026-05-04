@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1777877837276" clover="3.2.0">
+  <project timestamp="1777877837276" name="All files">
+    <metrics statements="84" coveredstatements="78" conditionals="39" coveredconditionals="36" methods="18" coveredmethods="17" elements="141" coveredelements="131" complexity="0" loc="84" ncloc="84" packages="1" files="2" classes="2"/>
+    <file name="cartService.js" path="/Users/syedtajudheen/Projects/shoppingcart-poc/backend/services/cartService.js">
+      <metrics statements="59" coveredstatements="58" conditionals="27" coveredconditionals="26" methods="12" coveredmethods="12"/>
+      <line num="1" count="2" type="stmt"/>
+      <line num="2" count="2" type="stmt"/>
+      <line num="4" count="2" type="stmt"/>
+      <line num="9" count="123" type="cond" truecount="2" falsecount="0"/>
+      <line num="10" count="6" type="stmt"/>
+      <line num="19" count="123" type="stmt"/>
+      <line num="31" count="38" type="cond" truecount="5" falsecount="0"/>
+      <line num="32" count="3" type="stmt"/>
+      <line num="35" count="35" type="cond" truecount="2" falsecount="0"/>
+      <line num="36" count="1" type="stmt"/>
+      <line num="39" count="34" type="stmt"/>
+      <line num="40" count="34" type="stmt"/>
+      <line num="42" count="34" type="cond" truecount="2" falsecount="0"/>
+      <line num="43" count="2" type="stmt"/>
+      <line num="44" count="2" type="cond" truecount="2" falsecount="0"/>
+      <line num="45" count="1" type="stmt"/>
+      <line num="47" count="1" type="stmt"/>
+      <line num="48" count="1" type="stmt"/>
+      <line num="50" count="32" type="stmt"/>
+      <line num="59" count="33" type="stmt"/>
+      <line num="60" count="33" type="stmt"/>
+      <line num="71" count="5" type="cond" truecount="2" falsecount="0"/>
+      <line num="72" count="2" type="stmt"/>
+      <line num="75" count="3" type="cond" truecount="2" falsecount="0"/>
+      <line num="76" count="1" type="stmt"/>
+      <line num="79" count="2" type="stmt"/>
+      <line num="80" count="2" type="stmt"/>
+      <line num="82" count="2" type="cond" truecount="2" falsecount="0"/>
+      <line num="83" count="1" type="stmt"/>
+      <line num="86" count="1" type="stmt"/>
+      <line num="87" count="1" type="stmt"/>
+      <line num="89" count="1" type="stmt"/>
+      <line num="90" count="1" type="stmt"/>
+      <line num="94" count="3" type="stmt"/>
+      <line num="95" count="3" type="stmt"/>
+      <line num="97" count="3" type="cond" truecount="2" falsecount="0"/>
+      <line num="98" count="1" type="stmt"/>
+      <line num="101" count="2" type="stmt"/>
+      <line num="102" count="2" type="stmt"/>
+      <line num="103" count="2" type="stmt"/>
+      <line num="107" count="5" type="stmt"/>
+      <line num="109" count="5" type="cond" truecount="1" falsecount="1"/>
+      <line num="110" count="0" type="stmt"/>
+      <line num="113" count="5" type="stmt"/>
+      <line num="114" count="5" type="cond" truecount="2" falsecount="0"/>
+      <line num="115" count="1" type="stmt"/>
+      <line num="118" count="4" type="stmt"/>
+      <line num="123" count="4" type="stmt"/>
+      <line num="125" count="4" type="stmt"/>
+      <line num="134" count="41" type="stmt"/>
+      <line num="135" count="41" type="stmt"/>
+      <line num="136" count="41" type="stmt"/>
+      <line num="137" count="41" type="stmt"/>
+      <line num="138" count="41" type="stmt"/>
+      <line num="145" count="81" type="stmt"/>
+      <line num="146" count="81" type="cond" truecount="2" falsecount="0"/>
+      <line num="147" count="81" type="stmt"/>
+      <line num="154" count="32" type="stmt"/>
+      <line num="158" count="2" type="stmt"/>
+    </file>
+    <file name="orderService.js" path="/Users/syedtajudheen/Projects/shoppingcart-poc/backend/services/orderService.js">
+      <metrics statements="25" coveredstatements="20" conditionals="12" coveredconditionals="10" methods="6" coveredmethods="5"/>
+      <line num="1" count="1" type="stmt"/>
+      <line num="2" count="1" type="stmt"/>
+      <line num="4" count="1" type="stmt"/>
+      <line num="8" count="10" type="cond" truecount="2" falsecount="0"/>
+      <line num="9" count="1" type="stmt"/>
+      <line num="12" count="9" type="stmt"/>
+      <line num="14" count="9" type="cond" truecount="4" falsecount="0"/>
+      <line num="15" count="1" type="stmt"/>
+      <line num="18" count="12" type="stmt"/>
+      <line num="26" count="8" type="stmt"/>
+      <line num="27" count="8" type="stmt"/>
+      <line num="39" count="8" type="stmt"/>
+      <line num="41" count="8" type="stmt"/>
+      <line num="43" count="8" type="stmt"/>
+      <line num="47" count="1" type="cond" truecount="1" falsecount="1"/>
+      <line num="48" count="0" type="stmt"/>
+      <line num="51" count="7" type="stmt"/>
+      <line num="53" count="1" type="cond" truecount="1" falsecount="1"/>
+      <line num="54" count="0" type="stmt"/>
+      <line num="57" count="1" type="stmt"/>
+      <line num="61" count="0" type="stmt"/>
+      <line num="62" count="0" type="stmt"/>
+      <line num="63" count="0" type="stmt"/>
+      <line num="70" count="8" type="stmt"/>
+      <line num="74" count="1" type="stmt"/>
+    </file>
+  </project>
+</coverage>
